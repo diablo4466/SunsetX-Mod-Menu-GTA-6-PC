@@ -18,10 +18,10 @@
 </p>
 
 <p align="center">
-<a href="SunsetX-Mod-Menu.zip?raw=true"><b>⬇️ Download now</b></a> · <a href="#install">Installation</a> · <a href="#what-is-in-it">All features</a> · <a href="#keys">Keys</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="#questions">Questions</a>
+<a href="SunsetX-Mod-Menu.zip?raw=true"><b>⬇️ Download now</b></a> · <a href="#install">Installation</a> · <a href="#preview">Preview</a> · <a href="#what-is-in-it">All features</a> · <a href="#keys">Keys</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="#questions">Questions</a>
 </p>
 
-<p align="center"><img src="images/banner.jpg" alt="The SunsetX menu" width="100%"></p>
+<p align="center"><img src="cover.jpg" alt="The SunsetX menu" width="100%"></p>
 
 ## Install
 
@@ -34,6 +34,15 @@ The SunsetX logo at the top of the screen shows that it works.
 > Windows may say it does not know the file. Press **More info**, then **Run anyway**.
 
 **Remove it:** double-click `Uninstall-SunsetX.cmd`. Anything it replaced is put back.
+
+## Preview
+
+<p align="center"><img src="preview.gif" alt="Browsing the SunsetX menu" width="80%"></p>
+
+| | |
+|:---:|:---:|
+| <img src="player.jpg" alt="Player, weapons and garage"> | <img src="people.jpg" alt="People, powers and chaos"> |
+| <img src="travel.jpg" alt="Travel, world and studio"> | <img src="lists.jpg" alt="Vehicle and weapon lists"> |
 
 ## What is in it
 
@@ -82,11 +91,9 @@ Press `/` to search everything, `F` to make a favourite, and `K` to give any swi
 
 SHA-256 of SunsetX-Mod-Menu.zip:
 
-`1ee061b4cf939f91abc084002e745fb85e5db5e50d8e3833dd41da366cae6d45`
+`b7eaf1f3b22b3cd02abfa4a42190f2ba4d1157eee2c5ced1036532eafcb0de71`
 </details>
 
 ---
 
 <p align="center"><img src="images/logo.png" alt="SunsetX" width="220"></p>
-
-Fan-made and free. Not affiliated with Rockstar Games or Take-Two Interactive. The licences of the open-source parts are in the ZIP, under `files/SunsetX/licenses`.
